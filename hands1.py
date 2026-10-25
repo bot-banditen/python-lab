@@ -14,6 +14,7 @@ while cap.isOpened():
     success, frame = cap.read()
     if not success:
         break
+
     frame_rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
     results = hands.process(frame_rgb)
 
